@@ -1,0 +1,4 @@
+[2025-12-20 23:30:00] INFO: Data Cleaning Assistant Pro initialized
+[2025-12-20 23:30:00] INFO: Application directories created successfully
+[2025-12-20 23:30:00] INFO: Sample datasets loaded: customers.csv, products.csv, sales.csv
+[2025-12-20 23:30:00] INFO: Setup completed - Application ready to use

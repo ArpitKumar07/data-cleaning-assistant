@@ -1,0 +1,71 @@
+==================================================
+DATA CLEANING ASSISTANT PRO - SAMPLE REPORT
+==================================================
+
+Report Generated: 2025-12-20 23:35:00
+Data Source: customers.csv
+
+📊 EXECUTIVE SUMMARY
+-------------------
+• Dataset Shape: 15 rows × 10 columns
+• Total Rows: 15
+• Total Columns: 10  
+• Memory Usage: 8.45 KB
+• Total Missing Values: 8
+• Missing Percentage: 5.33%
+• Data Quality Score: 82.5/100 (A-)
+
+🎯 DATA QUALITY ASSESSMENT
+-------------------------
+Overall Score: 82.5/100
+Grade: A-
+
+Score Breakdown:
+  • Completeness: 23.5/30
+  • Uniqueness: 18.0/20
+  • Consistency: 24.0/25
+  • Validity: 17.0/25
+
+⚠️ MISSING VALUES ANALYSIS
+-------------------------
+Total Missing Values: 8
+Overall Missing Percentage: 5.33%
+
+Columns with Missing Values:
+  • Age: 2 missing (13.33%)
+  • Salary: 3 missing (20.00%)
+  • JoinDate: 2 missing (13.33%)
+  • Notes: 1 missing (6.67%)
+
+📁 DATA TYPE DISTRIBUTION
+-------------------------
+int64: 1 columns (10.0%)
+  Sample columns: CustomerID
+object: 6 columns (60.0%)
+  Sample columns: Name, Email, City, Notes
+float64: 2 columns (20.0%)
+  Sample columns: Salary, Rating
+bool: 1 columns (10.0%)
+  Sample columns: IsActive
+
+🔢 UNIQUE VALUES ANALYSIS
+-------------------------
+CustomerID: 15 unique values (100.00%)
+  Samples: 1, 2, 3, 4, 5
+Name: 13 unique values (86.67%)
+  Samples: John Doe, Jane Smith, Bob Johnson
+Email: 14 unique values (93.33%)
+  Samples: john@email.com, jane@email.com, bob@email.com
+
+💡 RECOMMENDATIONS
+-----------------
+Based on the analysis, consider the following:
+
+1. Address 8 missing values using appropriate imputation methods
+2. Column 'Notes' has 6 empty values - consider if this column is necessary
+3. One duplicate row detected (CustomerID 1 & 7) - remove duplicates
+4. Consider converting 'JoinDate' to datetime format for better analysis
+
+==================================================
+END OF SAMPLE REPORT
+==================================================

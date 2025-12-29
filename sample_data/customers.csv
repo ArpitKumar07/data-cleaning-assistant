@@ -1,0 +1,16 @@
+CustomerID,Name,Email,Age,City,Salary,JoinDate,Rating,IsActive,Notes
+1,John Doe,john@email.com,35,New York,75000.50,2020-01-15,4.5,TRUE,"Regular customer"
+2,Jane Smith,jane@email.com,28,Los Angeles,82000.75,2019-03-22,4.7,TRUE,"Premium member"
+3,Bob Johnson,bob@email.com,,Chicago,,2018-11-05,3.8,FALSE,"Inactive account"
+4,Alice Brown,alice@email.com,42,Houston,68000.25,2021-06-30,4.2,TRUE,
+5,Charlie Wilson,charlie@email.com,31,Miami,91000.00,,4.9,TRUE,"New customer"
+6,,emily@email.com,26,Seattle,72000.50,2022-02-14,4.1,TRUE,""
+7,John Doe,john@email.com,35,New York,75000.50,2020-01-15,4.5,TRUE,"Duplicate entry"
+8,Frank Miller,frank@email.com,39,Boston,88000.00,2017-08-19,,TRUE,
+9,Grace Lee,grace@email.com,33,Denver,79000.75,2023-04-11,4.6,TRUE,"Employee referral"
+10,Henry Davis,henry@email.com,45,Atlanta,,2015-12-03,4.0,FALSE,"Retired"
+11,Iris Wilson,iris@email.com,29,Portland,85000.25,2022-09-28,4.8,TRUE,""
+12,Jack Moore,jack@email.com,,Dallas,76000.50,2021-11-17,4.3,TRUE,"Transferred"
+13,Karen Taylor,karen@email.com,37,Phoenix,93000.00,2019-07-04,4.7,TRUE,
+14,Liam Anderson,liam@email.com,32,San Diego,,2020-08-22,4.4,TRUE,"Part-time"
+15,Mia Thomas,mia@email.com,40,Minneapolis,87000.75,2018-05-16,4.9,TRUE,"VIP customer"
